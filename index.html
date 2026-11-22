@@ -1,32 +1,199 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#102b35">
-<meta name="description" content="Koçer Tesisat - Elazığ sıhhi tesisat, kombi ve petek temizliği, korniş montajı ve sineklik işleri.">
+<meta name="description" content="Koçer Tesisat Elazığ. Kombi ve petek temizliği, sıhhi tesisat, korniş montajı ve sineklik hizmetleri.">
 <title>Koçer Tesisat | Elazığ</title>
 <style>
-:root{--ink:#102b35;--teal:#0f766e;--mint:#d9f3eb;--cream:#f7f8f5;--gold:#e6b65c}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
-a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}.top{background:var(--ink);color:#fff;padding:14px 0}.nav{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:1.25rem;font-weight:800;letter-spacing:.3px}.brand span{color:var(--gold)}.nav a{text-decoration:none;font-weight:700}
-.hero{background:linear-gradient(120deg,#102b35 0%,#155b58 100%);color:white;padding:76px 0 82px}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}.eyebrow{color:#bce9dc;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.82rem}.hero h1{font-size:clamp(2.3rem,6vw,4.5rem);line-height:1.08;margin:12px 0 18px}.hero p{font-size:1.12rem;max-width:620px;color:#e2f1ed}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:13px 22px;font-weight:800}.btn.gold{background:var(--gold);color:#172d32}.btn.outline{border:1px solid #bce9dc;color:white}.hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:22px;padding:25px}.hero-card strong{display:block;font-size:1.25rem;margin-bottom:8px}.hero-card p{font-size:.98rem;margin:0}.section{padding:66px 0}.section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 10px}.lead{color:#52666a;max-width:700px;margin:0 0 28px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:white;border:1px solid #e4eae6;border-radius:18px;padding:22px;box-shadow:0 8px 24px #102b3508}.service .num{color:var(--teal);font-weight:900;font-size:.82rem;letter-spacing:1px}.service h3{margin:8px 0;font-size:1.15rem}.service p{margin:0;color:#5b6b6c}.band{background:var(--mint);padding:38px 0}.band-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.band h2{margin:0;font-size:1.7rem}.contact{background:white;border-radius:22px;padding:28px;border:1px solid #e5ebe7}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact a{font-weight:800;color:var(--teal);text-decoration:none}.foot{background:var(--ink);color:#d9e6e2;padding:24px 0;font-size:.92rem}.foot-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:760px){.hero-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:55px 0}.services{grid-template-columns:1fr 1fr}.band-inner{align-items:flex-start;flex-direction:column}.nav{flex-wrap:wrap}}
-@media(max-width:480px){.services{grid-template-columns:1fr}.nav>a:last-child{font-size:.9rem}}
-</style></head>
+:root {
+  --dark:#102b35;
+  --teal:#087e78;
+  --gold:#f0bd55;
+  --light:#f5f7f5;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  color:var(--dark);
+  background:var(--light);
+  line-height:1.6;
+}
+.wrap {width:min(1100px,92%);margin:auto}
+header {
+  background:var(--dark);
+  color:white;
+  padding:18px 0;
+}
+.nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+.brand {font-size:24px;font-weight:900}
+.brand span {color:var(--gold)}
+.nav a {color:white;text-decoration:none;font-weight:bold}
+.hero {
+  background:linear-gradient(130deg,#102b35,#126c66);
+  color:white;
+  padding:75px 0;
+}
+.hero h1 {
+  font-size:clamp(36px,6vw,65px);
+  line-height:1.1;
+  margin:12px 0;
+}
+.hero p {font-size:18px;max-width:650px;color:#e0eeeb}
+.eyebrow {color:var(--gold);font-weight:bold;letter-spacing:2px}
+.btn {
+  display:inline-block;
+  padding:14px 24px;
+  border-radius:30px;
+  background:var(--gold);
+  color:var(--dark);
+  font-weight:bold;
+  text-decoration:none;
+  margin:8px 8px 0 0;
+}
+.btn.secondary {background:white}
+section {padding:60px 0}
+h2 {font-size:32px;margin:0 0 10px}
+.lead {color:#647477;margin-bottom:28px}
+.services {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.service {
+  background:white;
+  padding:24px;
+  border-radius:18px;
+  border:1px solid #e1e8e5;
+  box-shadow:0 8px 25px #102b3510;
+}
+.service h3 {margin:8px 0;font-size:21px}
+.service p {margin:0;color:#58696b}
+.num {font-weight:900;color:var(--teal);font-size:13px}
+.featured {
+  border:3px solid var(--gold);
+  background:linear-gradient(145deg,#fffdf5,#fff);
+  box-shadow:0 12px 30px #b8872b30;
+}
+.tag {
+  display:inline-block;
+  background:var(--gold);
+  color:var(--dark);
+  padding:5px 12px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:900;
+}
+.featured h3 {font-size:24px}
+.contact {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+  padding:45px 20px;
+}
+.contact h2 {color:var(--gold)}
+.contact a {color:white;font-weight:bold}
+footer {
+  background:#0b2028;
+  color:white;
+  padding:22px;
+  text-align:center;
+}
+@media(max-width:750px) {
+  .services {grid-template-columns:1fr}
+  .nav {flex-wrap:wrap}
+  .hero {padding:55px 0}
+}
+</style>
+</head>
 <body>
-<header class="top"><div class="wrap nav"><div class="brand">KOÇER <span>TESİSAT</span></div><a href="tel:+905411070923">☎ 0541 107 09 23</a></div></header>
+
+<header>
+<div class="wrap nav">
+  <div class="brand">KOÇER <span>TESİSAT</span></div>
+  <a href="tel:+905411070923">☎ 0541 107 09 23</a>
+</div>
+</header>
+
 <main>
-<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Elazığ ve çevresi</div><h1>İşiniz sağlam,<br>içiniz rahat olsun.</h1><p>Koçer Tesisat olarak tesisat, kombi-petek, korniş montajı ve sineklik işleriniz için iletişime geçebilirsiniz.</p><div class="actions"><a class="btn gold" href="https://wa.me/905411070923?text=Merhaba%20Ko%C3%A7er%20Tesisat%2C%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Yaz</a><a class="btn outline" href="tel:+905411070923">Hemen Ara</a></div></div><aside class="hero-card"><strong>Koçer Tesisat</strong><p>Elazığ'da eviniz ve iş yeriniz için pratik tesisat ve montaj çözümleri.</p></aside></div></section>
-<section class="section"><div class="wrap"><h2>Hizmetlerimiz</h2><p class="lead">İhtiyacınızı anlatın, yapılacak işi birlikte değerlendirelim.</p><div class="services">
-<article class="service"><div class="num">01 / TESİSAT</div><h3>Sıhhi Tesisat</h3><p>Su tesisatı ve sıhhi tesisat işleriniz için destek.</p></article>
-<article class="service"><div class="num">02 / ISITMA</div><h3>Kombi ve Petek</h3><p>Kombi ve petek tesisatıyla ilgili işleriniz.</p></article>
-<article class="service"><div class="num">03 / MONTAJ</div><h3>Korniş Montajı</h3><p>Korniş montajı ve korniş işleriniz özenle değerlendirilir.</p></article>
-<article class="service"><div class="num">04 / MONTAJ</div><h3>Sineklik</h3><p>Pencere ve kapılarınız için sineklik işleri.</p></article>
-<article class="service"><div class="num">05 / İLETİŞİM</div><h3>Hızlı İletişim</h3><p>Telefonla arayın veya WhatsApp üzerinden fotoğraf gönderin.</p></article>
-<article class="service"><div class="num">06 / ELAZIĞ</div><h3>Yerel Hizmet</h3><p>Elazığ içindeki işleriniz için bizimle iletişime geçin.</p></article>
-</div></div></section>
-<section class="band"><div class="wrap band-inner"><h2>İşinizi konuşalım.</h2><a class="btn gold" href="https://wa.me/905411070923" target="_blank" rel="noopener">WhatsApp ile İletişim</a></div></section>
-<section class="section"><div class="wrap"><h2>İletişim</h2><p class="lead">Teklif ve bilgi almak için bize ulaşın.</p><div class="contact contact-grid"><div><strong>Telefon</strong><br><a href="tel:+905411070923">0541 107 09 23</a></div><div><strong>WhatsApp</strong><br><a href="https://wa.me/905411070923" target="_blank" rel="noopener">Mesaj gönder</a></div><div><strong>Hizmet bölgesi</strong><br>Elazığ</div><div><strong>İşletme</strong><br>Koçer Tesisat</div></div></div></section>
-</main><footer class="foot"><div class="wrap foot-inner"><span>© <span id="year"></span> Koçer Tesisat</span><span>Elazığ • Telefon: 0541 107 09 23</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
-</body></html>
+<section class="hero">
+<div class="wrap">
+  <div class="eyebrow">ELAZIĞ VE ÇEVRESİ</div>
+  <h1>İşiniz sağlam,<br>içiniz rahat olsun!</h1>
+  <p>Koçer Tesisat olarak sıhhi tesisat, kombi ve petek temizliği, korniş montajı ve sineklik hizmetlerimizle yanınızdayız.</p>
+  <a class="btn" href="https://wa.me/905411070923">WhatsApp'tan Ulaşın</a>
+  <a class="btn secondary" href="tel:+905411070923">Hemen Arayın</a>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <h2>Hizmetlerimiz</h2>
+  <p class="lead">Elazığ'da güvenilir tesisat ve montaj hizmetleri.</p>
+
+  <div class="services">
+
+    <article class="service">
+      <div class="num">01 / TESİSAT</div>
+      <h3>Sıhhi Tesisat</h3>
+      <p>Su tesisatı, tamir ve sıhhi tesisat işleriniz için hizmet.</p>
+    </article>
+
+    <article class="service featured">
+      <span class="tag">ÖNE ÇIKAN HİZMET</span>
+      <div class="num">02 / KOMBİ & PETEK</div>
+      <h3>Kombi & Petek Temizliği</h3>
+      <p>Petek temizliği, kombi bakımı ve ısıtma sistemi işleriniz için profesyonel destek. Daha verimli ısınma için bize ulaşın.</p>
+    </article>
+
+    <article class="service">
+      <div class="num">03 / MONTAJ</div>
+      <h3>Korniş Montajı</h3>
+      <p>Korniş montajı ve tüm korniş işleriniz özenle yapılır.</p>
+    </article>
+
+    <article class="service">
+      <div class="num">04 / MONTAJ</div>
+      <h3>Sineklik</h3>
+      <p>Pencere ve kapılarınız için sineklik hizmetleri.</p>
+    </article>
+
+    <article class="service">
+      <div class="num">05 / İLETİŞİM</div>
+      <h3>Hızlı İletişim</h3>
+      <p>WhatsApp üzerinden fotoğraf göndererek bilgi alabilirsiniz.</p>
+    </article>
+
+    <article class="service">
+      <div class="num">06 / HİZMET BÖLGESİ</div>
+      <h3>Elazığ ve Çevresi</h3>
+      <p>Hizmetlerimiz hakkında bilgi almak için bizi arayın.</p>
+    </article>
+
+  </div>
+</div>
+</section>
+
+<div class="contact">
+  <h2>Koçer Tesisat</h2>
+  <p>İşinizi konuşalım, size yardımcı olalım.</p>
+  <p>Telefon: <a href="tel:+905411070923">0541 107 09 23</a></p>
+  <a class="btn" href="https://wa.me/905411070923">WhatsApp ile İletişim</a>
+</div>
+
+</main>
+
+<footer>
+  © 2026 Koçer Tesisat | Elazığ
+</footer>
+
+</body>
+</html>
