@@ -115,7 +115,8 @@ h2{margin:0;color:var(--ink);font-size:clamp(29px,4vw,40px);line-height:1.15;let
     loadAdsTag(); updateConsent(); remember('granted');
   });
   document.getElementById('ads-consent-reject').addEventListener('click', function(){remember('denied');});
-  if (consent === 'granted') { loadAdsTag(); updateConsent(); }
+  loadAdsTag();
+  if (consent === 'granted') updateConsent();
   else if (consent === 'unset') { banner.hidden = false; }
   document.addEventListener('click', function(event){
     var target = event.target;
