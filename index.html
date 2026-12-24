@@ -91,7 +91,7 @@ h2{margin:0;color:var(--ink);font-size:clamp(29px,4vw,40px);line-height:1.15;let
   try { consent = localStorage.getItem(consentKey) || 'unset'; } catch (e) {}
   var tagReady = false;
   function loadAdsTag(){
-    if (tagReady) return;
+    if (tagReady || window.gtag) return;
     tagReady = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
